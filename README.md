@@ -2,7 +2,7 @@
 
 > **This repository holds the framework and evaluation code for the ICCV Workshops 2025 Paper *"RICO: Two Realistic Benchmarks and an In-Depth Analysis for Incremental Learning in Object Detection"*.**  
 >  
-> [Read the paper on arXiv](https://arxiv.org/abs/2508.13878)  
+> [Read the paper](https://openaccess.thecvf.com/content/ICCV2025W/CLVision/html/Neuwirth-Trapp_RICO_Two_Realistic_Benchmarks_and_an_In-Depth_Analysis_for_Incremental_ICCVW_2025_paper.html) (Best Paper Award in CLVision Workshop)
 >  
 > The methods evaluated in the paper are not provided.  
 >  
